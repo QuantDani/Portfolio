@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daniel Alonso - Portafolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">DANIEL ALONSO</div>
+    <nav>
+      <a href="#projects-section" data-en="Work" data-es="Work">Work</a>
+      <a href="#about" data-en="About" data-es="About">About</a>
+      <a href="#contact" data-en="Contact" data-es="Contact">Contact</a>
+      <div class="language-switcher">
+        <div class="switch-container">
+          <img src="https://flagicons.lipis.dev/flags/4x3/es.svg" alt="Español" class="flag es-flag active" data-lang="es">
+          <label class="switch">
+            <input type="checkbox" class="language-toggle">
+            <span class="slider round"></span>
+          </label>
+          <img src="https://flagicons.lipis.dev/flags/4x3/gb.svg" alt="English" class="flag en-flag" data-lang="en">
+        </div>
+      </div>
+    </nav>
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <div class="mobile-nav" id="mobile-nav">
+      <a href="#projects-section" data-en="Work" data-es="Work">Work</a>
+      <a href="#about" data-en="About" data-es="About">About</a>
+      <a href="#contact" data-en="Contact" data-es="Contact">Contact</a>
+      <div class="language-switcher">
+        <div class="switch-container">
+          <img src="https://flagicons.lipis.dev/flags/4x3/es.svg" alt="Español" class="flag es-flag active" data-lang="es">
+          <label class="switch">
+            <input type="checkbox" class="language-toggle">
+            <span class="slider round"></span>
+          </label>
+          <img src="https://flagicons.lipis.dev/flags/4x3/gb.svg" alt="English" class="flag en-flag" data-lang="en">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="text-section">
+      <h1 id="hero-title">HI, I AM <span>DANIEL ALONSO.</span></h1>
+      <p id="hero-description" data-en="A mathematics student passionate about data science and quantitative finance, aiming to transform data into intelligent decisions." data-es="Un estudiante de matemáticas apasionado por el data science y las finanzas cuantitativas, con el objetivo de transformar datos en decisiones inteligentes."></p>
+      <div class="buttons">
+        <a href="#contact" class="btn" id="contact-me-btn"><span data-en="CONTACT ME" data-es = "CONTÁCTAME">CONTÁCTAME</span> <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        <a href="https://www.youtube.com/@quant_dani" class="icon-btn" target="_blank"><i class="fab fa-youtube" ></i></a>
+        <a href="https://x.com/QuantDani" class="icon-btn" target="_blank">𝕏</a>
+        <a href="https://github.com/QuantDani" class="icon-btn" target="_blank"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+    <div class="image-section">
+      <img src="foto cv sonrisa.png" alt="Foto de Daniel Alonso">
+    </div>
+  </main>
+
+  <div class="degradado-div"></div>
+
+
+  <section class="projects" id="projects-section">
+    <h2 id="projects-title" data-en="FEATURED PROJECTS" data-es="PROYECTOS DESTACADOS">PROYECTOS DESTACADOS</h2>
+    <p id="projects-intro" data-en="Here are some of the projects I've chosen that showcase my interest in the world of data and finance." data-es="Aquí estan algunos de los proyectos que he elegido que muestran mi interés por el mundo de los datos y las finanzas."></p>
+
+    <div class="project">
+      <div class="project-image">
+        <img src="foto proyecto 1.png" alt="Project 1">
+      </div>
+      <div class="project-content">
+        <h3 id="project1-title" data-en="Employing the Ornstein-Uhlenbeck model to trade volatility." data-es="Empleando el modelo de Ornstein-Uhlenbeck para operar la volatilidad.">Empleando el modelo de Ornstein-Uhlenbeck para operar la volatilidad.</h3>
+        <p id="project1-description" data-en="I explored how to trade market volatility using this powerful stochastic model, understanding its key parameters and why it's ideal for capturing the mean-reversion behavior of the VIX." data-es="Exploré como como operar la volatilidad del mercado a través  de este potente modelo estocástico, comprendiendo sus parámetros clave y por qué es ideal para capturar el comportamiento de reversión a la media del VIX."></p>
+        <div class="project-info">
+          <div><span data-en="Year" data-es="Año">Año</span><span>2025</span></div>
+          <div><span data-en="Technology" data-es="Tecnología">Tecnología</span><span data-en = "Python with Numpy" data-es = "Python con Numpy">Python con Numpy</span></div>
+        </div>
+        <div class="project-buttons">
+          <a href="https://youtu.be/mKhUZx_FaPc?si=3RL5YNm4lt1qEuSe" class="demo" target="_blank" ><span data-en="WATCH VIDEO" data-es = "VER VÍDEO">VER VÍDEO</span> <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <a href="https://github.com/QuantDani/VIX-Volatitlity" class="github" target="_blank" ><span data-en = "VIEW ON GITHUB" data-es = "VER EN GITHUB">VER EN GITHUB</span> <i class="fab fa-github"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="project-image">
+        <img src="foto proyecto 2.png" alt="Project 2">
+      </div>
+      <div class="project-content">
+        <h3 id="project2-title" data-en="Training a neural network to measure market risk." data-es="Entrenando una red neuronal para medir el riesgo en el mercado.">Entrenando una red neuronal para medir el riesgo en el mercado.</h3>
+        <p id="project2-description" data-en="I collected historical data from a series of technical indicators to train a simple neural network with the aim of forecasting the probability of an imminent market downturn." data-es="Recopilé datos históricos de una serie de indicadores técnicos para el entrenamiento de una sencilla red neuronal con el objetivo de pronosticar la probabilidad de una caída inminente en el mercado."></p>
+        <div class="project-info">
+          <div><span data-en="Year" data-es="Año">Año</span><span>2024</span></div>
+          <div><span data-en="Technology" data-es="Tecnología">Tecnología</span><span data-en = "Python with Pandas and PyTorch" data-es = "Python con Pandas y Pytorch">Python with Pandas and PyTorch</span></div>
+        </div>
+        <div class="project-buttons">
+          <a href="https://youtu.be/1-XG9y-CulI?si=kPoiOSxIJAxDKfLM" class="demo" target="_blank" ><span data-en="WATCH VIDEO" data-es = "VER VÍDEO">VER VÍDEO</span> <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <a href="https://colab.research.google.com/drive/1gOOb9SoqcEHCUVkVUhxZdWHWZFkJu6CK?usp=sharing" class="github" target="_blank"><span data-en = "VIEW ON COLAB" data-es = "VER EN COLAB">VER EN COLAB</span> <i class="fab fa-google"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="project-image">
+        <img src="foto proyecto 3.png" alt="Project 2">
+      </div>
+      <div class="project-content">
+        <h3 id="project3-title" data-en="Statistical analysis of Bitcoin's historical behavior." data-es="Análisis estadístico del comportamiento histórico de Bitcoin.">Análisis estadístico del comportamiento histórico de Bitcoin.</h3>
+        <p id="project3-description" data-en="I analyzed Bitcoin's historical behavior since 2015, trying to find behavioral patterns that would allow a better understanding of the asset's nature." data-es="Analicé el comportamiento histórico de Bitcoin desde 2015, tratando de hallar patrones de comportamiento que permitieran entender mejor la naturaleza del activo."></p>
+        <div class="project-info">
+          <div><span data-en="Year" data-es="Año">Año</span><span>2024</span></div>
+          <div><span data-en="Technology" data-es="Tecnología">Tecnología</span><span data-en="Python with Pandas and Numpy" data-es = "Python con Pandas y Numpy">Python con Pandas y Numpy</span></div>
+        </div>
+        <div class="project-buttons">
+          <a href="https://youtu.be/eBQXqUyzBEU?si=ZE5IK3KEQTyvT9ZK" class="demo" target="_blank"><span data-en="WATCH VIDEO" data-es = "VER VÍDEO">VER VÍDEO</span> <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <a href="https://colab.research.google.com/drive/1RIaNd6vROT8RxbIOn-nT9suHfsLRq93L?usp=sharing" class="github" target="_blank"><span data-en = "VIEW ON COLAB" data-es = "VER EN COLAB">VER EN COLAB</span> <i class="fab fa-google"></i></a>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+
+  <section id="about" class="info-section">
+    <div class="section-title">
+      <h2 id="about-title" data-en="ABOUT ME" data-es="SOBRE MÍ">SOBRE MÍ</h2>
+    </div>
+    <div class="section-content">
+      <p id="about-description" data-en="I am a Mathematics student enthusiastic about everything related to data science and quantitative finance. I enjoy exploring data, programming in Python and C++, and finding ways to apply theory to real-world problems. I am curious by nature, I like learning new things, and I am always experimenting with ideas that blend mathematics, technology, and finance. If I'm not programming, I love to go for a run, hit the gym, and cook." data-es="Soy un estudiante de Matemáticas entusiasmado con todo lo que tenga que ver con data science y finanzas cuantitativas. Disfruto explorando datos, programando en Python y C++, y buscando formas de aplicar la teoría a problemas reales. Soy curioso por naturaleza, me gusta aprender cosas nuevas y siempre estoy experimentando con ideas que mezclen matemáticas, tecnología y finanzas. Si no estoy programando, me encanta salir a correr, ir al gimnasio y cocinar."></p>
+      <div class="buttons">
+        <a href="Daniel Alonso Resume.pdf" class="btn" id="download-cv-btn" data-en="DOWNLOAD CV" data-es="DESCARGAR CV">DESCARGAR CV</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="capabilities" class="info-section">
+    <div class="section-title">
+      <h2 id="capabilities-title" data-en="MY SKILLS" data-es="MIS HABILIDADES">MIS HABILIDADES</h2>
+    </div>
+    <div class="section-content">
+      <p id="capabilities-intro" data-en="I always try to learn new skills and knowledge. This is what I have learned so far:" data-es="Siempre trato de aprender nuevas habilidades y conocimientos. Esto es algo que llevo aprendido de momento:"></p>
+      <div class="capabilities-list">
+        <div class="skill-tag">PYTHON</div>
+        <div class="skill-tag">C++</div>
+        <div class="skill-tag">NUMPY</div>
+        <div class="skill-tag">PANDAS</div>
+        <div class="skill-tag">MATPLOTLIB</div>
+        <div class="skill-tag">SQL</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact-section">
+    <div class="contact-container">
+        <div class="contact-info">
+            <h2 id="connect-title">LET'S CONNECT</h2>
+            <p id="contact-cv-text">
+              <span data-en="For more information, here is my" data-es="Para más información, aquí está mi">Para más información, aquí está mi</span>
+              <a href="Daniel Alonso Resume.pdf" download data-en="resume" data-es="CV">CV</a>
+            </p>
+            <div class="contact-socials">
+                <a href="https://www.linkedin.com/in/daniel-alonso-marin-a06633274/" class="icon-btn" target="_blank"><i class="fab fa-linkedin-in" ></i></a>
+                <a href="https://x.com/QuantDani" class="icon-btn" target="_blank">𝕏</a>
+                <a href="https://github.com/QuantDani" class="icon-btn" target="_blank"><i class="fab fa-github"></i></a>
+            </div>
+            <p class="copyright" data-en="&copy; 2025 Daniel Alonso" data-es="&copy; 2025 Daniel Alonso">&copy; 2025 Daniel Alonso</p>
+        </div>
+        <form action="https://formspree.io/f/xeoroyzl" method="POST" class="contact-form">
+            <label for="name" data-en="Name" data-es="Nombre">Nombre</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email" data-en="Email" data-es="Email">Email</label>
+            <input type="email" id="email" name="email">
+
+            <label for="subject" data-en="Subject" data-es="Asunto">Asunto</label>
+            <input type="text" id="subject" name="subject" required>
+
+            <label for="message" data-en="Message" data-es="Mensaje">Mensaje</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button type="submit" class="btn" id="send-btn">
+              <span data-en="SUBMIT" data-es="ENVIAR">ENVIAR</span>
+              <i class="fa fa-paper-plane"></i> 
+            </button>
+        </form>
+    </div>
+  </section>
+  <script src="script.js"></script>
+</body>
+</html>

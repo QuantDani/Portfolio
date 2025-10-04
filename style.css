@@ -1,0 +1,626 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'SF Pro Display', Arial, Helvetica, sans-serif;
+      background-color: #111;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 25px;
+      position: relative;
+      background-color: #000;
+    }
+
+    header .logo {
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    header nav {
+      display: flex;
+      gap: 30px;
+    }
+
+    header nav a {
+      text-decoration: none;
+      color: #fff;
+      font-size: 14px;
+      transition: color 0.3s;
+    }
+
+    header nav a:hover {
+      color: #cfd2cd;
+    }
+
+    /* Hamburger */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+      gap: 5px;
+    }
+
+    .hamburger span {
+      width: 25px;
+      height: 3px;
+      background: #fff;
+      border-radius: 5px;
+    }
+
+    .mobile-nav {
+      display: none;
+      flex-direction: column;
+      background: #111;
+      position: absolute;
+      top: 60px;
+      right: 20px;
+      padding: 20px;
+      border-radius: 10px;
+      gap: 15px;
+      z-index: 10;
+    }
+
+    .mobile-nav a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 16px;
+    }
+
+    /* Language Switcher Styles */
+.language-switcher {
+  display: flex;
+  align-items: center;
+  margin-left: auto; /* Para alinear a la derecha en el header */
+  position: relative; /* Ajustar posición si es necesario */
+  z-index: 100; /* Asegurar que esté por encima de otros elementos si hay superposición */
+}
+
+.switch-container {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* Espacio entre banderas y switch */
+}
+
+.language-switcher .flag {
+  width: 25px; /* Tamaño de la bandera */
+  border-radius: 2px;
+  height: auto;
+  opacity: 0.5; /* Banderas inactivas un poco más tenues */
+  transition: opacity 0.3s ease;
+  cursor: pointer;
+}
+
+.language-switcher .flag.active {
+  opacity: 1; /* Bandera activa con opacidad completa */
+}
+
+/* El switch real */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 40px; /* Ancho del switch */
+  height: 20px; /* Alto del switch */
+}
+
+/* Oculta el input por defecto del navegador */
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* El slider (el fondo del switch) */
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  -webkit-transition: .4s;
+  transition: .4s;
+  border-radius: 20px; /* Redondeado */
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 16px; /* Alto del "círculo" */
+  width: 16px; /* Ancho del "círculo" */
+  left: 2px;
+  bottom: 2px;
+  background-color: white;
+  -webkit-transition: .4s;
+  transition: .4s;
+  border-radius: 50%;
+}
+
+input:checked + .slider {
+  background-color: #2196F3; /* Color cuando está "encendido" */
+}
+
+input:focus + .slider {
+  box-shadow: 0 0 1px #2196F3;
+}
+
+input:checked + .slider:before {
+  -webkit-transform: translateX(20px); /* Mueve el círculo a la derecha */
+  -ms-transform: translateX(20px);
+  transform: translateX(20px);
+}
+
+/* Round sliders */
+.slider.round {
+  border-radius: 20px;
+}
+
+.slider.round:before {
+  border-radius: 50%;
+}
+
+/* Media Queries para el header y el selector de idioma en pantallas pequeñas */
+@media (max-width: 768px) {
+  header {
+    flex-wrap: wrap; /* Permite que los elementos se envuelvan */
+  }
+
+  .language-switcher {
+    order: 3; /* Asegura que el selector de idioma se posicione bien */
+    width: 100%; /* Ocupa todo el ancho disponible */
+    justify-content: center; /* Centra el selector de idioma */
+    margin-top: 10px; /* Espacio superior */
+    margin-bottom: 10px; /* Espacio inferior */
+    margin-left: 0; /* Elimina el margen automático */
+  }
+
+  .mobile-nav {
+    order: 2; /* Para que la navegación móvil aparezca antes del selector de idioma si se envuelve */
+  }
+}
+    /* Main Section */
+    .container {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      min-height: 80vh;
+      padding: 0 40px;
+      gap: 30px;
+      background-color: #000;
+    }
+
+    .text-section {
+      max-width: 50%;
+    }
+
+    .text-section h1 {
+      font-size: 50px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .text-section h1 span {
+      display: block;
+    }
+
+    .text-section p {
+      color: #aaa;
+      margin-bottom: 20px;
+    }
+
+    .buttons {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      background-color: #d4e157;
+      color: #111;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 30px;
+      font-weight: bold;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: background 0.3s;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      background-color: #c0ca33;
+    }
+
+    .icon-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #222;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background 0.3s;
+      text-decoration: none;
+      color: #cfd2cd;
+    }
+
+    .icon-btn:hover {
+      background: #333;
+    }
+
+    .icon-btn i {
+      font-size: 18px;
+    }
+
+    /* Image section */
+    .image-section {
+      background: #ffffff;
+      border-radius: 15px;
+    }
+
+    .image-section img {
+      width: 350px;
+      border-radius: 10px;
+      display: block;
+    }
+
+    .degradado-div {
+      /* Aquí se aplica el degradado */
+      background-image: linear-gradient(to bottom, #000000, #111111);
+      
+      /* Estilos para el div */
+      width: 100%;
+      height: 30px; /* Puedes ajustar la altura como prefieras */
+    }
+
+
+    /* Featured Projects */
+    .projects {
+      padding: 80px 40px;
+    }
+
+    .projects h2 {
+      font-size: 36px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .projects > p {
+      color: #8f8f8f;
+      margin-bottom: 50px;
+    }
+
+    .project {
+      display: flex;
+      gap: 40px;
+      padding-top: 40px;
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+      border-top: 1px solid rgb(94, 94, 94);
+    }
+
+    .project-image {
+      flex: 1;
+      background: #222;
+      border-radius: 15px;
+    }
+
+    .project-image img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .project-content {
+      flex: 1;
+    }
+
+    .project-content h3 {
+      font-size: 22px;
+      margin-bottom: 15px;
+    }
+
+    .project-content p {
+      color: #aaa;
+      margin-bottom: 20px;
+    }
+
+    .project-info {
+      margin-bottom: 20px;
+    }
+
+    .project-info div {
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px solid #333;
+      padding: 8px 0;
+    }
+
+    .project-buttons {
+      display: flex;
+      gap: 20px;
+    }
+
+    .project-buttons a {
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .project-buttons a.demo {
+      color: #d4e157;
+    }
+
+    .project-buttons a.github {
+      color: #8bc34a;
+    }
+
+    /* --- ESTILOS PARA ABOUT, CAPABILITIES & EXPERIENCE --- */
+    .info-section {
+      display: flex;
+      padding: 100px 40px;
+      gap: 40px;
+      border-top: 1px solid #222;
+    }
+
+    .info-section .section-title {
+      flex: 1;
+    }
+
+    .info-section .section-title h2 {
+      font-size: 3rem;
+      font-weight: bold;
+      line-height: 1.1;
+    }
+    
+    .info-section .section-content {
+      flex: 2;
+      max-width: 650px;
+    }
+
+    .info-section .section-content p {
+      color: #aaa;
+      font-size: 1.1rem;
+      margin-bottom: 30px;
+    }
+
+    /* Capabilities */
+    .capabilities-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .skill-tag {
+      border: 1px solid #555;
+      padding: 8px 20px;
+      border-radius: 20px;
+      font-size: 14px;
+      cursor: default;
+      transition: all 0.3s;
+    }
+    
+    .skill-tag:hover {
+        background-color: #222;
+        border-color: #888;
+    }
+
+    /* Experience */
+    .experience-item {
+        margin-bottom: 40px;
+    }
+    .experience-item:last-child {
+        margin-bottom: 0;
+    }
+
+    .experience-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 5px;
+    }
+
+    .experience-header h3 {
+      font-size: 1.2rem;
+    }
+
+    .experience-header .date {
+        color: #aaa;
+        font-size: 0.9rem;
+    }
+    
+    .experience-item .company {
+        color: #8bc34a;
+        font-weight: bold;
+        display: block;
+        margin-bottom: 10px;
+    }
+
+    /* --- NUEVOS ESTILOS PARA LA SECCIÓN DE CONTACTO --- */
+    .contact-section {
+        padding: 100px 40px;
+        background-color: #000;
+        border-top: 1px solid #222;
+    }
+    .contact-container {
+        display: flex;
+        justify-content: space-between;
+        gap: 60px;
+        max-width: 1100px;
+        margin: 0 auto;
+    }
+    .contact-info {
+        flex: 1;
+        max-width: 450px;
+        display: flex;
+        flex-direction: column;
+    }
+    .contact-info h2 {
+        font-size: 50px;
+        font-weight: bold;
+        margin-bottom: 30px;
+        line-height: 1.2;
+    }
+    .contact-info p {
+        color: #fff;
+        margin-bottom: 25px;
+        font-size: 16px;
+    }
+    .contact-info a {
+        color: #fff;
+        text-decoration: none;
+        border-bottom: 2px solid #d4e157;
+        padding-bottom: 2px;
+        transition: color 0.3s, border-color 0.3s;
+    }
+    .contact-info a:hover {
+        color: #d4e157;
+    }
+    .contact-socials {
+        display: flex;
+        gap: 25px;
+        margin-top: 20px;
+    }
+    .contact-socials a {
+        color: #fff;
+        font-size: 24px;
+        border-bottom: none;
+    }
+    .contact-socials a:hover {
+        color: #d4e157;
+    }
+    .contact-info .copyright {
+        margin-top: auto;
+        padding-top: 30px;
+        color: #888;
+        font-size: 14px;
+    }
+    .contact-form {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        max-width: 500px;
+    }
+    .contact-form label {
+        margin-bottom: 8px;
+        color: #aaa;
+        font-size: 14px;
+    }
+    .contact-form input,
+    .contact-form textarea {
+        background-color: #1a1a1a;
+        border: 1px solid #333;
+        border-radius: 5px;
+        padding: 15px;
+        color: #fff;
+        font-family: inherit;
+        font-size: 16px;
+        margin-bottom: 20px;
+        transition: border-color 0.3s, box-shadow 0.3s;
+    }
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+        outline: none;
+        border-color: #d4e157;
+        box-shadow: 0 0 5px rgba(212, 225, 87, 0.5);
+    }
+    .contact-form textarea {
+        resize: vertical;
+        min-height: 120px;
+    }
+    .contact-form .btn {
+        align-self: flex-start;
+    }
+    
+    /* --- FOOTER --- */
+    footer {
+        padding: 20px 40px;
+        text-align: center;
+        color: #888;
+        font-size: 14px;
+        background-color: #000;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      header nav {
+        display: none;
+      }
+
+      .hamburger {
+        display: flex;
+      }
+
+      .container {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+      }
+
+      .text-section {
+        max-width: 100%;
+        margin-bottom: 30px;
+      }
+
+      .text-section h1 {
+        font-size: 35px;
+      }
+
+      .image-section img {
+        width: 220px;
+      }
+
+      .buttons {
+        justify-content: center;
+      }
+
+      .project {
+        flex-direction: column;
+      }
+      
+      /* --- ESTILOS RESPONSIVE PARA LAS SECCIONES --- */
+      .info-section {
+        flex-direction: column;
+        padding: 60px 20px;
+        gap: 20px;
+      }
+      .info-section .section-title h2 {
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+      }
+      .info-section .section-content {
+          max-width: 100%;
+      }
+      .experience-header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      /* --- ESTILOS RESPONSIVE PARA CONTACTO --- */
+      .contact-section {
+          padding: 60px 20px;
+      }
+      .contact-container {
+          flex-direction: column;
+          gap: 50px;
+      }
+      .contact-info h2 {
+          font-size: 40px;
+      }
+}
